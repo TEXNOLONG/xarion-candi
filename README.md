@@ -1,3 +1,9 @@
+# XARION / candi
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 # Candi, a library and utilities for `Membangun Candi` project in Golang
 
 [![Build Status](https://github.com/golangid/candi/workflows/build/badge.svg)](https://github.com/golangid/candi/actions)
